@@ -25,7 +25,7 @@ Options:
          
 If both -c and --all are missing, only the first chain is processed.
 
-Example: CIF2Seq -i home/25C8.cif -o 25C8_seq.txt --all
+Example:    CIF2Seq -i home/25C8.cif -o 25C8_seq.txt --all
 
 
 ## CIF2secondary
@@ -35,7 +35,7 @@ The output legend is: H = helix; E = extended (strand, sheet); . = other.
 Options:
 * -i <filename>: Input file for CIF structure
 
-Example: CIF2secondary -i home/25C8.cif
+Example:    CIF2secondary -i home/25C8.cif
 
 
 ## CIFCorrector
@@ -44,7 +44,7 @@ Adds missing oxygen atoms to protein structure backbones.
 Parameter:
 * the input filename of the CIF structure to correct
 
-Example: CIFCorrector home/25C8.cif
+Example:    CIFCorrector home/25C8.cif
 
 
 ## CIFEditor
@@ -54,7 +54,7 @@ Parameter:
 * the input filename of the CIF structure to edit
 * the output filename where store the work
 
-Example: CIFEditor home/25C8.cif home/25C8_edit.cif
+Example:    CIFEditor home/25C8.cif home/25C8_edit.cif
 
 
 ## CIFMover
