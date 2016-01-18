@@ -25,7 +25,8 @@ Options:
          
 If both -c and --all are missing, only the first chain is processed.
 
-Example:    CIF2Seq -i home/25C8.cif -o 25C8_seq.txt --all
+Example:    
+      CIF2Seq -i home/25C8.cif -o 25C8_seq.txt --all
 
 
 ## CIF2secondary
