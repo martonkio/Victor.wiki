@@ -94,17 +94,13 @@ Options:
 * -s <1,2,3>    : SS calculation(default 3) => 1 = CIF fields, 2 = torsion angles, 3 = DSSP
 
                              1,2: H = helix, E = extended(strand,sheet), . = other
-
                                3: H = alpha-helix, E = sheet, B = bridge, G = 3-10-helix, 
-
                                   I = pi-helix, T = n-Turn, S = bend
 
 * --ext         : Extended output (default false). Write the type of aminoacid:
 
                                N = negative charge, \t P = positive charge
-
                                h = hydrophilic, \t + = hydrophobic
-
                                t   , = neutral (hydrophobic)
 
 * -v            \t verbose output\n\n"
